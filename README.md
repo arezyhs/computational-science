@@ -1,6 +1,6 @@
 # 🧮 Computational Science Projects
 
-Repository ini berisi kumpulan proyek-proyek **Computational Science** yang mengimplementasikan berbagai metode numerik dan teknik komputasi untuk memecahkan masalah-masalah ilmiah dan teknik. Setiap proyek mendemonstrasikan penerapan algoritma matematika dan analisis data menggunakan Python dan MATLAB/Octave.
+Repository ini berisi kumpulan proyek-proyek **Computational Science** yang mengimplementasikan berbagai metode numerik dan teknik komputasi untuk memecahkan masalah-masalah ilmiah dan teknik. Setiap proyek mendemonstrasikan penerapan algoritma matematika, analisis data, dan komputasi aljabar linear menggunakan Python dan MATLAB/Octave.
 
 ## 📂 Daftar Proyek
 
@@ -21,6 +21,12 @@ Repository ini berisi kumpulan proyek-proyek **Computational Science** yang meng
 - **Metode**: Golden Section Search untuk optimisasi
 - **Aplikasi**: Analisis tegangan maksimum material Aluminium 6061-T651
 - **Fitur**: Regresi polinomial dan pencarian nilai optimal
+
+### 4. 🔢 [Analisis Eigenvalue dan Eigenvector](./eigenvalue-analysis/)
+- **Bahasa**: MATLAB & Python
+- **Metode**: Perhitungan eigenvalue dan eigenvector matriks
+- **Aplikasi**: Analisis transformasi linear dan karakteristik matriks
+- **Fitur**: Interface CLI, visualisasi, dan komputasi simbolik
 
 ## 🎯 Tujuan Pembelajaran
 
@@ -54,6 +60,7 @@ Proyek-proyek ini mendemonstrasikan penerapan computational science untuk:
 - **Teknik Sipil**: Analisis erosi dan infrastruktur
 - **Oseanografi**: Pemodelan topografi dasar laut
 - **Material Science**: Karakterisasi sifat mekanis material
+- **Aljabar Linear**: Analisis transformasi dan sistem dinamis
 
 ## 📖 Cara Menggunakan
 
